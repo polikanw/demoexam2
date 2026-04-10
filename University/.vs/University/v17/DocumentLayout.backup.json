@@ -1,0 +1,302 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\teacherspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\teacherspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|c:\\users\\sql\\desktop\\\u0432\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0438\u0432\u0430\u043D\u043E\u0432 \u0441\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\university\\university\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\workloadpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\workloadpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\workloadeditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\workloadeditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\teacherspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\teacherspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sql\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\workloadpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\workloadpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\workloadeditdialog.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\workloadeditdialog.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\teachereditdialog.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\teachereditdialog.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\teachereditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\teachereditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\registerwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\registerwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\loginwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\loginwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\university\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4204350-F9D2-45DE-98FB-777B11D04112}|University\\University.csproj|solutionrelative:university\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "University\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:16:31.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\App.xaml",
+              "RelativeDocumentMoniker": "University\\App.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\App.xaml",
+              "RelativeToolTip": "University\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:15:52.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\sql\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwCsAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:15:16.027Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkloadPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadPage.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\WorkloadPage.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadPage.xaml",
+              "RelativeToolTip": "University\\Windows\\WorkloadPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:14:12.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WorkloadEditDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadEditDialog.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\WorkloadEditDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadEditDialog.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\WorkloadEditDialog.xaml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAiwJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:13:27.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeachersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeachersPage.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\TeachersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeachersPage.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\TeachersPage.xaml.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAiwIQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:11:33.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:16:59.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\App.config",
+              "RelativeDocumentMoniker": "University\\App.config",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\App.config",
+              "RelativeToolTip": "University\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-10T10:11:23.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkloadEditDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadEditDialog.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\WorkloadEditDialog.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadEditDialog.xaml",
+              "RelativeToolTip": "University\\Windows\\WorkloadEditDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:13:11.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TeachersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeachersPage.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\TeachersPage.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeachersPage.xaml",
+              "RelativeToolTip": "University\\Windows\\TeachersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:10:07.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeacherEditDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeacherEditDialog.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\TeacherEditDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeacherEditDialog.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\TeacherEditDialog.xaml.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAUwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:08:53.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkloadPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadPage.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\WorkloadPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\WorkloadPage.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\WorkloadPage.xaml.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAiwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:14:27.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TeacherEditDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeacherEditDialog.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\TeacherEditDialog.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\TeacherEditDialog.xaml",
+              "RelativeToolTip": "University\\Windows\\TeacherEditDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:08:36.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:06:49.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\RegisterWindow.xaml",
+              "RelativeToolTip": "University\\Windows\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:05:55.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "University\\Windows\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "University\\Windows\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAiwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:01:27.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\SessionManager.cs",
+              "RelativeDocumentMoniker": "University\\SessionManager.cs",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\SessionManager.cs",
+              "RelativeToolTip": "University\\SessionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T10:02:37.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "University\\Windows\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\\u0412\u0430\u043B\u0438\u0443\u043B\u043B\u0438\u043D\u0430 \u0418\u0432\u0430\u043D\u043E\u0432 \u0421\u0438\u0440\u044F\u0447\u0435\u043D\u043A\u043E\\University\\University\\Windows\\LoginWindow.xaml",
+              "RelativeToolTip": "University\\Windows\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T10:00:56.3Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
